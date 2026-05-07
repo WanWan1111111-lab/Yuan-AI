@@ -1,0 +1,13 @@
+# 项目文档和计划文件
+plan.md
+new.md
+project.md
+
+# 依赖
+node_modules/
+
+# 环境变量
+.env
+
+# 编辑器
+.vscode/
